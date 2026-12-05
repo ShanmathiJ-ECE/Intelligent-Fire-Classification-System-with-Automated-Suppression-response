@@ -1,0 +1,6 @@
+train: C:\Users\shanm\Desktop\fire_detection\merged_dataset\train\images
+val: C:\Users\shanm\Desktop\fire_detection\merged_dataset\valid\images
+test: C:\Users\shanm\Desktop\fire_detection\merged_dataset\test\images
+
+nc: 3
+names: ['fire', 'fire', 'other', 'fire']

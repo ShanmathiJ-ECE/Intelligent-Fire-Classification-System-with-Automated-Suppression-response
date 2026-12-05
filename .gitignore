@@ -1,0 +1,43 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Datasets
+dataset/
+classification_dataset*/
+merged_dataset/
+video_frames/
+video_frames_split/
+test_images/
+
+# Raw training outputs
+runs/
+last.pt
+
+# IDE settings
+.vscode/
+.idea/
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.log
+Thumbs.db
+.DS_Store
+
+# Duplicate training files
+Docs/**/weights/
+train_batch*.jpg
+val_batch*.jpg
+Docs/detect/detect/fire_detection_v1*/
+Docs/detect/detect/fire_detection_v2/
+Docs/detect/detect/predict/
+/Docs/Training_Results/
